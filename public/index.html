@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service A - Inventaris Buku</title>
+    <link rel="stylesheet" href="style.css?v=2.0">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>18223076 - E Library - Books Service</h1>
+            <p>Sistem Manajemen Stok & Riwayat Peminjaman Buku</p>
+        </header>
+
+        <div class="action-bar">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Cari judul atau penulis buku..." onkeyup="searchBooks()">
+                <button class="btn-clear" onclick="clearSearch()" id="btn-clear" style="display: none;">✖ Clear</button>
+            </div>
+            <button class="btn-add" onclick="showAddBookModal()">Tambah Buku Baru</button>
+        </div>
+
+        <main>
+            <div id="loading">Memuat data buku...</div>
+            <div id="book-grid" class="grid-container">
+                <!-- Daftar buku akan muncul di sini -->
+            </div>
+        </main>        
+    </div>
+
+    <!-- Modal Tambah Buku -->
+    <div id="modal-add-book" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeAddBookModal()">&times;</span>
+            <h2>Tambah Buku Baru</h2>
+            <form id="form-add-book" onsubmit="addBook(event)">
+                <div class="form-group">
+                    <label for="book-title">Judul Buku:</label>
+                    <input type="text" id="book-title" required placeholder="Masukkan judul buku">
+                </div>
+                <div class="form-group">
+                    <label for="book-author">Penulis:</label>
+                    <input type="text" id="book-author" required placeholder="Masukkan nama penulis">
+                </div>
+                <button type="submit" class="btn-submit">Tambah Buku</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Riwayat Peminjaman -->
+    <div id="modal-history" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Riwayat Peminjaman</h2>
+            <div id="modal-body">
+                <p>Memuat data dari Service B...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+[
+  {
+    "id": 101,
+    "title": "Pemrograman Web Modern",
+    "author": "Budi Raharjo",
+    "available": true
+  },
+  {
+    "id": 102,
+    "title": "Algoritma dan Struktur Data",
+    "author": "Rinaldi Munir",
+    "available": true
+  },
+  {
+    "id": 103,
+    "title": "Kecerdasan Buatan",
+    "author": "Suyanto",
+    "available": true
+  },
+  {
+    "id": 104,
+    "title": "Sistem Operasi",
+    "author": "Bambang Hariyanto",
+    "available": false
+  },
+  {
+    "id": 105,
+    "title": "Jaringan Komputer",
+    "author": "Onno W. Purbo",
+    "available": true
+  },
+  {
+    "id": 106,
+    "title": "Basis Data Relasional",
+    "author": "Fathansyah",
+    "available": true
+  },
+  {
+    "id": 107,
+    "title": "Rekayasa Perangkat Lunak",
+    "author": "Roger S. Pressman",
+    "available": true
+  },
+  {
+    "id": 108,
+    "title": "Keamanan Sistem Informasi",
+    "author": "Dony Ariyus",
+    "available": true
+  },
+  {
+    "id": 109,
+    "title": "Matematika Diskrit",
+    "author": "Rinaldi Munir",
+    "available": true
+  },
+  {
+    "id": 110,
+    "title": "Pengantar Cloud Computing",
+    "author": "Ekoji",
+    "available": true
+  },
+  {
+    "id": 111,
+    "title": "Machine Learning Dasar",
+    "author": "Andrew Ng",
+    "available": true
+  },
+  {
+    "id": 112,
+    "title": "Deep Learning with Python",
+    "author": "Francois Chollet",
+    "available": true
+  },
+  {
+    "id": 113,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "available": true
+  },
+  {
+    "id": 114,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "available": false
+  },
+  {
+    "id": 115,
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "available": true
+  },
+  {
+    "id": 116,
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "available": true
+  },
+  {
+    "id": 117,
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "available": true
+  },
+  {
+    "id": 118,
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "available": true
+  },
+  {
+    "id": 119,
+    "title": "Head First Design Patterns",
+    "author": "Eric Freeman",
+    "available": true
+  },
+  {
+    "id": 120,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "available": true
+  },
+  {
+    "id": 121,
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "Kurose & Ross",
+    "available": true
+  },
+  {
+    "id": 122,
+    "title": "Operating System Concepts",
+    "author": "Silberschatz",
+    "available": true
+  },
+  {
+    "id": 123,
+    "title": "Database System Concepts",
+    "author": "Silberschatz",
+    "available": true
+  },
+  {
+    "id": 124,
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Russell & Norvig",
+    "available": true
+  },
+  {
+    "id": 125,
+    "title": "Modern Operating Systems",
+    "author": "Andrew S. Tanenbaum",
+    "available": true
+  },
+  {
+    "id": 126,
+    "title": "Compilers: Principles, Techniques, and Tools",
+    "author": "Aho & Ullman",
+    "available": true
+  },
+  {
+    "id": 127,
+    "title": "Computer Architecture: A Quantitative Approach",
+    "author": "Hennessy & Patterson",
+    "available": true
+  },
+  {
+    "id": 129,
+    "title": "Software Engineering",
+    "author": "Ian Sommerville",
+    "available": true
+  },
+  {
+    "id": 130,
+    "title": "Discrete Mathematics and Its Applications",
+    "author": "Kenneth Rosen",
+    "available": true
+  },
+  {
+    "id": 131,
+    "title": "Tes",
+    "author": "Admin Tes",
+    "available": true
+  },
+  {
+    "id": 132,
+    "title": "Tes 1",
+    "author": "Admin Tes 1",
+    "available": true
+  }
+]

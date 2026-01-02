@@ -1,0 +1,14 @@
+{
+  "name": "book-service",
+  "version": "1.0.0",
+  "description": "Layanan Inventaris Buku - Service A",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "set LOAN_SERVICE_HOST=localhost&& set LOAN_SERVICE_USE_HTTPS=false&& node server.js",
+    "prod": "set LOAN_SERVICE_HOST=stevan.tugastst.my.id&& set LOAN_SERVICE_USE_HTTPS=true&& node server.js"
+  },
+  "keywords": ["book", "inventory", "service"],
+  "author": "",
+  "license": "ISC"
+}
